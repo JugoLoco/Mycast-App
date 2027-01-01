@@ -1,0 +1,32 @@
+MYCAST: REGISTRO DE CAMBIOS
+Versión actual: 1.0 (01/01/2027)
+App Android para pasar la pantalla y los videos del celular a un TV TCL o RCA.
+
+======================================================================
+v1.0: primera versión pública  (01/01/2027)
+======================================================================
+Transmitir
+ - Espejo de la pantalla del celular en el TV, con sonido, en tres calidades.
+
+Videos, música y fotos
+ - Envío del archivo original, con la pantalla del celular apagada.
+ - Conversión en el momento de los formatos que el TV no reproduce.
+ - Navegador que frena anuncios, ventanas emergentes y saltos a otros sitios.
+ - Subtítulos desde un archivo, traducidos sin internet o generados a partir
+   de la voz del video.
+ - Cola de videos y seguir donde quedaste.
+
+Control remoto
+ - Flechas, OK, volumen, canales, números, colores, fuente y menú.
+ - Volumen y silencio reales, leídos del TV.
+ - Netflix, YouTube, Amazon, tienda y todas las apps, si el TV las tiene.
+ - Teclado: lo que escribís en el celular va al TV.
+ - Mouse pad táctil para el cursor del TV, en Números.
+ - Ícono propio «Control TV».
+ - Apagado programado.
+
+General
+ - Búsqueda automática del TV, que confirma si es TCL o RCA.
+ - Guía dentro de la app, en español y en inglés.
+
+Falta confirmar en un TV real: el teclado y el mouse pad.
